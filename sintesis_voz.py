@@ -23,7 +23,7 @@ def clima(city):
 #opcional
 #voz("Hola como estas soy asistente deL clima introduce el clima que quieres ver .")
 
-#Nose poque cuando colo la introducion de voz introduce pero despues no menciona
+#Nose poque cuando colo la introducion de voz introduce pero despues no menciona lo demas 
 #como lo de arriba el clima en {city} es : . no lo menciona pero si quito la introducion si lo menciona
 #Por esa rason lo puse opcional
 
